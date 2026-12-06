@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T11:57:27.431760",
+  "generated_at": "2026-12-06T18:33:36.225224",
   "schema_version": 1,
   "version": "3.133",
   "script_hash": "eb9aac916af3",
@@ -104,6 +104,133 @@
           "sufficient": true
         }
       }
+    },
+    {
+      "activity_id": "i219150261",
+      "date": "2026-12-06",
+      "start_datetime": "2026-12-06T17:39:12",
+      "type": "VirtualRide",
+      "name": "E-HT \u00b7 Longue Z2 1h20",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2734,
+          "moving_secs": 2734,
+          "start_secs": 0,
+          "end_secs": 2734,
+          "avg_power": 110,
+          "max_power": 206,
+          "avg_hr": 125,
+          "max_hr": 139,
+          "min_hr": 93,
+          "avg_cadence": 91.875275,
+          "zone": 1,
+          "w_bal_start": 14400,
+          "w_bal_end": 14399,
+          "training_load": 28.879984
+        }
+      ],
+      "zone_basis": "power",
+      "dfa": {
+        "avg": 1.131,
+        "p25": 1.036,
+        "p50": 1.128,
+        "p75": 1.218,
+        "tiz_easy": {
+          "secs": 2243,
+          "pct": 85.5,
+          "avg_hr": 126,
+          "avg_watts": 111
+        },
+        "tiz_endurance": {
+          "secs": 380,
+          "pct": 14.5,
+          "avg_hr": 131,
+          "avg_watts": 113
+        },
+        "tiz_tempo": null,
+        "tiz_supra": null,
+        "drift": {
+          "first_third_avg": 1.204,
+          "last_third_avg": 1.087,
+          "delta": -0.117,
+          "interpretable": true
+        },
+        "easy_guard_crossing": {
+          "marker_dfa_a1": 1.0,
+          "secs_in_band": 666,
+          "contiguous_secs": 101,
+          "n_qualifying_segments": 2,
+          "n_eligible_segments": 2,
+          "reason": "ok",
+          "estimate_eligible": true,
+          "estimate_reason": "ok",
+          "avg_hr": 132,
+          "avg_watts": 114
+        },
+        "lt1_crossing": {
+          "marker_dfa_a1": 0.75,
+          "secs_in_band": 1,
+          "contiguous_secs": 1,
+          "n_qualifying_segments": 0,
+          "n_eligible_segments": 0,
+          "reason": "insufficient_total_dwell",
+          "estimate_eligible": false,
+          "estimate_reason": "insufficient_total_dwell",
+          "avg_hr": null,
+          "avg_watts": null
+        },
+        "lt2_crossing": {
+          "marker_dfa_a1": 0.5,
+          "secs_in_band": 0,
+          "contiguous_secs": 0,
+          "n_qualifying_segments": 0,
+          "n_eligible_segments": 0,
+          "reason": "no_samples_in_band",
+          "estimate_eligible": false,
+          "estimate_reason": "no_samples_in_band",
+          "avg_hr": null,
+          "avg_watts": null
+        },
+        "quality": {
+          "valid_secs": 2623,
+          "total_secs": 2734,
+          "valid_pct": 95.9,
+          "artifact_state": "complete",
+          "artifact_coverage_pct": 100.0,
+          "artifact_rate_avg": 0.31,
+          "sufficient": true
+        }
+      }
+    },
+    {
+      "activity_id": "i219150058",
+      "date": "2026-12-06",
+      "start_datetime": "2026-12-06T17:39:11",
+      "type": "VirtualRide",
+      "name": "Zwift - Intervals icu: Reprise \u00b7 Z2 60' HT (110-118 W)",
+      "interval_summary": null,
+      "intervals": [
+        {
+          "type": "RECOVERY",
+          "duration_secs": 2739,
+          "moving_secs": 2739,
+          "start_secs": 0,
+          "end_secs": 2739,
+          "avg_power": 110,
+          "max_power": 221,
+          "avg_hr": 125,
+          "max_hr": 139,
+          "min_hr": 93,
+          "avg_cadence": 91.78058,
+          "zone": 1,
+          "w_bal_start": 14400,
+          "w_bal_end": 14399,
+          "training_load": 28.911674
+        }
+      ],
+      "zone_basis": "power"
     }
   ],
   "fetch_state": {
@@ -124,6 +251,44 @@
         "last_attempt": "2026-11-25T16:37:49.429841",
         "status": "ok",
         "reason": "ok"
+      }
+    },
+    "i219150261": {
+      "date": "2026-12-06",
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-06T18:33:36.225224",
+        "last_attempt": "2026-12-06T18:33:36.225224",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-06T17:25:42.564+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-06T18:33:36.225224",
+        "last_attempt": "2026-12-06T18:33:36.225224",
+        "status": "ok",
+        "reason": "ok"
+      }
+    },
+    "i219150058": {
+      "date": "2026-12-06",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-06T18:33:36.225224",
+        "last_attempt": "2026-12-06T18:33:36.225224",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-06T17:25:13.947+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-06T18:33:36.225224",
+        "last_attempt": "2026-12-06T18:33:36.225224",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-06T18:38:36.225224"
       }
     }
   }
