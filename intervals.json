@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:21:09.082954",
+  "generated_at": "2026-12-08T22:34:14.546357",
   "schema_version": 1,
   "version": "3.133",
   "script_hash": "eb9aac916af3",
@@ -205,34 +205,6 @@
       }
     },
     {
-      "activity_id": "i219150058",
-      "date": "2026-12-06",
-      "start_datetime": "2026-12-06T17:39:11",
-      "type": "VirtualRide",
-      "name": "Zwift - Intervals icu: Reprise \u00b7 Z2 60' HT (110-118 W)",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2739,
-          "moving_secs": 2739,
-          "start_secs": 0,
-          "end_secs": 2739,
-          "avg_power": 110,
-          "max_power": 221,
-          "avg_hr": 125,
-          "max_hr": 139,
-          "min_hr": 93,
-          "avg_cadence": 91.78058,
-          "zone": 1,
-          "w_bal_start": 14400,
-          "w_bal_end": 14399,
-          "training_load": 28.911674
-        }
-      ],
-      "zone_basis": "power"
-    },
-    {
       "activity_id": "i219990014",
       "date": "2026-12-08",
       "start_datetime": "2026-12-08T16:36:59",
@@ -391,26 +363,6 @@
         "reason": "ok"
       }
     },
-    "i219150058": {
-      "date": "2026-12-06",
-      "paired_planned": true,
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-06T18:33:36.225224",
-        "last_attempt": "2026-12-06T18:33:36.225224",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-12-06T17:25:13.947+00:00"
-      },
-      "streams": {
-        "attempts": 7,
-        "first_seen": "2026-12-06T18:33:36.225224",
-        "last_attempt": "2026-12-08T16:21:09.082954",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-08T16:51:09.082954"
-      }
-    },
     "i219990014": {
       "date": "2026-12-08",
       "paired_planned": true,
@@ -423,12 +375,12 @@
         "source_icu_sync_date": "2026-12-08T16:09:06.212+00:00"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-08T16:21:09.082954",
-        "last_attempt": "2026-12-08T16:21:09.082954",
+        "last_attempt": "2026-12-08T22:34:14.546357",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-08T16:26:09.082954"
+        "next_retry_at": "2026-12-08T22:39:14.546357"
       }
     }
   }
