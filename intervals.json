@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:18:36.771180",
+  "generated_at": "2026-12-08T16:21:09.082954",
   "schema_version": 1,
   "version": "3.133",
   "script_hash": "eb9aac916af3",
@@ -231,6 +231,126 @@
         }
       ],
       "zone_basis": "power"
+    },
+    {
+      "activity_id": "i219990014",
+      "date": "2026-12-08",
+      "start_datetime": "2026-12-08T16:36:59",
+      "type": "Run",
+      "name": "Pont-H\u00e9bert - Footing 25'",
+      "interval_summary": [
+        "1x 14s 87bpm",
+        "1x 2s 92bpm",
+        "1x 5m 128bpm",
+        "3x 6m27s 142bpm",
+        "1x 3m59s 149bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "14s@87bpm24rpm",
+          "duration_secs": 14,
+          "moving_secs": 13,
+          "start_secs": 0,
+          "end_secs": 14,
+          "avg_hr": 87,
+          "max_hr": 92,
+          "min_hr": 80,
+          "avg_cadence": 24.357143,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "2s@92bpm64rpm",
+          "duration_secs": 2,
+          "moving_secs": 2,
+          "start_secs": 14,
+          "end_secs": 16,
+          "avg_hr": 92,
+          "max_hr": 93,
+          "min_hr": 92,
+          "avg_cadence": 63.5,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "300s@128bpm81rpm",
+          "duration_secs": 300,
+          "moving_secs": 300,
+          "start_secs": 16,
+          "end_secs": 316,
+          "avg_hr": 128,
+          "max_hr": 137,
+          "min_hr": 88,
+          "avg_cadence": 80.62334,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "387s@142bpm82rpm",
+          "duration_secs": 380,
+          "moving_secs": 380,
+          "start_secs": 316,
+          "end_secs": 696,
+          "avg_hr": 138,
+          "max_hr": 144,
+          "min_hr": 133,
+          "avg_cadence": 82.66842,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "moving_secs": 1,
+          "start_secs": 696,
+          "end_secs": 697,
+          "avg_hr": 142,
+          "max_hr": 142,
+          "min_hr": 142,
+          "avg_cadence": 81.0,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "387s@142bpm82rpm",
+          "duration_secs": 390,
+          "moving_secs": 390,
+          "start_secs": 697,
+          "end_secs": 1087,
+          "avg_hr": 143,
+          "max_hr": 148,
+          "min_hr": 138,
+          "avg_cadence": 81.94359,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "387s@142bpm82rpm",
+          "duration_secs": 390,
+          "moving_secs": 390,
+          "start_secs": 1087,
+          "end_secs": 1477,
+          "avg_hr": 145,
+          "max_hr": 153,
+          "min_hr": 142,
+          "avg_cadence": 82.00513,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "239s@149bpm82rpm",
+          "duration_secs": 239,
+          "moving_secs": 239,
+          "start_secs": 1477,
+          "end_secs": 1716,
+          "avg_hr": 149,
+          "max_hr": 156,
+          "min_hr": 145,
+          "avg_cadence": 82.10879,
+          "zone": 3
+        }
+      ],
+      "zone_basis": "hr"
     }
   ],
   "fetch_state": {
@@ -283,12 +403,32 @@
         "source_icu_sync_date": "2026-12-06T17:25:13.947+00:00"
       },
       "streams": {
-        "attempts": 6,
+        "attempts": 7,
         "first_seen": "2026-12-06T18:33:36.225224",
-        "last_attempt": "2026-12-08T11:18:36.771180",
+        "last_attempt": "2026-12-08T16:21:09.082954",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-08T11:23:36.771180"
+        "next_retry_at": "2026-12-08T16:51:09.082954"
+      }
+    },
+    "i219990014": {
+      "date": "2026-12-08",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-08T16:21:09.082954",
+        "last_attempt": "2026-12-08T16:21:09.082954",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-08T16:09:06.212+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-08T16:21:09.082954",
+        "last_attempt": "2026-12-08T16:21:09.082954",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-08T16:26:09.082954"
       }
     }
   }
