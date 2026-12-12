@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-12T07:25:35.854744",
+    "last_updated": "2026-12-12T10:45:03.180865",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.133"
@@ -218,17 +218,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 12.87,
-      "atl": 6.66,
-      "tsb": 6.21,
-      "ramp_rate": -0.33,
-      "fitness_source": "Decayed from yesterday (today's planned workouts not yet completed)"
+      "ctl": 12.32,
+      "atl": 3.89,
+      "tsb": 8.43,
+      "ramp_rate": -0.88,
+      "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 180.7,
-      "w_prime": 17849,
+      "eftp": 180.5,
+      "w_prime": 17831,
       "w_prime_kj": 17.8,
-      "p_max": 755,
+      "p_max": 754,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -287,7 +287,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 569,
+      "steps": 2150,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -604,7 +604,7 @@
           },
           "coverage_ratio": 0.71,
           "ftp_used": 194,
-          "w_prime_used": 17849,
+          "w_prime_used": 17831,
           "ftp_staleness_days": 37,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
@@ -656,15 +656,14 @@
         }
       }
     },
-    "consistency_index": 0.33,
+    "consistency_index": 0.5,
     "consistency_details": {
-      "planned_days": 3,
+      "planned_days": 2,
       "completed_days": 2,
       "matched_days": 1,
       "planned_dates": [
         "2026-12-08",
-        "2026-12-11",
-        "2026-12-12"
+        "2026-12-11"
       ],
       "completed_dates": [
         "2026-12-06",
@@ -685,7 +684,7 @@
           "weeks_available": 4
         },
         "stream_2": {
-          "planned_tss_delta": 11.27,
+          "planned_tss_delta": 6.15,
           "hard_sessions_planned": 0,
           "current_week_hard_days_completed": 0,
           "current_week_hard_days_total": 0,
@@ -721,19 +720,19 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 180.7,
-    "w_prime": 17849,
+    "eftp": 180.5,
+    "w_prime": 17831,
     "w_prime_kj": 17.8,
-    "p_max": 755,
+    "p_max": 754,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-12T07:25:35.853702",
+    "calculation_timestamp": "2026-12-12T10:45:03.180124",
     "data_quality": {
       "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 2,
       "activities_28d": 3,
-      "planned_workouts_7d": 3,
+      "planned_workouts_7d": 2,
       "ftp_history_days": {
         "indoor": 28,
         "outdoor": 92
@@ -1298,7 +1297,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 569,
+      "steps": 2150,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1312,42 +1311,42 @@
   "planned_workouts": [
     {
       "id": 153884871,
-      "date": "2026-12-12",
-      "name": "E-HT \u00b7 Longue Z2 1h20",
+      "date": "2026-12-13",
+      "name": "Z2 45' HT (110-118 W)",
       "type": "WORKOUT",
       "sport_type": "VirtualRide",
-      "planned_tss": 44,
-      "duration_hours": 1.33,
-      "duration_formatted": "1h20m",
+      "planned_tss": 24,
+      "duration_hours": 0.75,
+      "duration_formatted": "45m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Plan perte de poids \u2192 76 kg. Cibles en watts D500 (ERG), FTP int\u00e9rieure 180 W.\nLongue raccourcie (1h50 \u2192 1h20) pour la reprise.\nZ2 \u00e0 110-118 W. FC plafond 135 : si elle d\u00e9passe 135 \u00e0 watts constants, retour au calme. Profil Edge \u00ab Home trainer \u00bb. Pi\u00e8ce 17-18 \u00b0C, ventilateur. 1 bidon, 40-60 g de glucides/h au-del\u00e0 d'une heure.\n\n\u00c9chauffement\n- 10m ramp 90-110w 85-95rpm\n\nZ2\n- 65m 110-118w 85-95rpm\n\nRetour au calme\n- 5m 90w"
+      "description": "Seulement si HRV \u2265 32 le matin. Sinon : repos ou marche.\nRemplace la longue 1h20 du 12/12 (P1 skip). Cibles en watts D500 (ERG), FTP int\u00e9rieure 180 W. FC plafond 135. Profil Edge \u00ab Home trainer \u00bb. Pi\u00e8ce 17-18 \u00b0C, ventilateur. 1 bidon.\n\n\u00c9chauffement\n- 10m ramp 90-110w 85-95rpm\n\nZ2\n- 30m 110-118w 85-95rpm\n\nRetour au calme\n- 5m 90w"
     },
     {
       "id": 153884872,
       "date": "2026-12-15",
-      "name": "Footing 40'",
+      "name": "Footing 30'",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 35,
-      "duration_hours": 0.67,
-      "duration_formatted": "40m",
+      "planned_tss": 24,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Plan perte de poids \u2192 76 kg. Footing facile : FC 125-140, allure o\u00f9 tu peux parler. Marche 1-2 min si la FC d\u00e9passe 140, puis repars. Terrain plat, chaussures de course.\n\n\u00c9chauffement\n- 5m Z1 HR\n\nFooting\n- 30m Z2 HR\n\nRetour au calme\n- 5m Z1 HR"
+      "description": "Seulement si HRV \u2265 32 le matin. Sinon : repos ou marche.\nPlan perte de poids \u2192 76 kg. Footing facile : FC 125-140, allure o\u00f9 tu peux parler. Marche 1-2 min si la FC d\u00e9passe 140, puis repars. Terrain plat.\n\n\u00c9chauffement\n- 5m Z1 HR\n\nFooting\n- 20m Z2 HR\n\nRetour au calme\n- 5m Z1 HR"
     },
     {
       "id": 153884873,
       "date": "2026-12-17",
-      "name": "Footing 40' + renfo full-body",
+      "name": "Footing 30' + renfo full-body",
       "type": "WORKOUT",
       "sport_type": "Run",
-      "planned_tss": 35,
-      "duration_hours": 0.67,
-      "duration_formatted": "40m",
+      "planned_tss": 24,
+      "duration_hours": 0.5,
+      "duration_formatted": "30m",
       "workout_summary": null,
       "has_terrain": false,
-      "description": "Plan perte de poids \u2192 76 kg. Footing facile : FC 125-140, allure o\u00f9 tu peux parler. Marche 1-2 min si la FC d\u00e9passe 140, puis repars. Terrain plat, chaussures de course.\nJuste apr\u00e8s : renfo full-body 20 min (onglet \u00ab Jeudi \u00bb de l'appli Renfo) : split squat bulgare 2\u00d78/jambe \u00b7 soulev\u00e9 de terre roumain 1 jambe 2\u00d78/jambe \u00b7 pompes inclin\u00e9es 2\u00d78 \u00b7 rowing 1 bras 2\u00d710/bras \u00b7 gainage 2\u00d730 s. RIR 3, jamais \u00e0 l'\u00e9chec. Ajouter son S-RPE \u00e0 cette s\u00e9ance.\n\n\u00c9chauffement\n- 5m Z1 HR\n\nFooting\n- 30m Z2 HR\n\nRetour au calme\n- 5m Z1 HR"
+      "description": "Seulement si HRV \u2265 32 le matin. Sinon : repos ou marche.\nPlan perte de poids \u2192 76 kg. Footing facile : FC 125-140, allure o\u00f9 tu peux parler. Marche 1-2 min si la FC d\u00e9passe 140, puis repars. Terrain plat.\nJuste apr\u00e8s : renfo full-body 20 min (onglet \u00ab Jeudi \u00bb de l'appli Renfo), 2 s\u00e9ries RIR 3. Ajouter son S-RPE \u00e0 cette s\u00e9ance.\n\n\u00c9chauffement\n- 5m Z1 HR\n\nFooting\n- 20m Z2 HR\n\nRetour au calme\n- 5m Z1 HR"
     },
     {
       "id": 153884875,
