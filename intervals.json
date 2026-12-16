@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:06:36.213837",
+  "generated_at": "2026-12-16T16:13:05.437467",
   "schema_version": 1,
   "version": "3.133",
   "script_hash": "eb9aac916af3",
@@ -224,6 +224,85 @@
         }
       ],
       "zone_basis": "hr"
+    },
+    {
+      "activity_id": "i223574687",
+      "date": "2026-12-16",
+      "start_datetime": "2026-12-16T16:38:02",
+      "type": "Run",
+      "name": "Pont-H\u00e9bert Course \u00e0 pied",
+      "interval_summary": [
+        "4x 6m39s 140bpm",
+        "1x 3m25s 149bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "399s@140bpm83rpm",
+          "duration_secs": 386,
+          "moving_secs": 386,
+          "start_secs": 0,
+          "end_secs": 386,
+          "avg_hr": 132,
+          "max_hr": 146,
+          "min_hr": 87,
+          "avg_cadence": 82.1658,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "399s@140bpm83rpm",
+          "duration_secs": 399,
+          "moving_secs": 399,
+          "start_secs": 386,
+          "end_secs": 785,
+          "avg_hr": 141,
+          "max_hr": 148,
+          "min_hr": 135,
+          "avg_cadence": 84.34336,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "399s@140bpm83rpm",
+          "duration_secs": 417,
+          "moving_secs": 417,
+          "start_secs": 785,
+          "end_secs": 1202,
+          "avg_hr": 140,
+          "max_hr": 147,
+          "min_hr": 137,
+          "avg_cadence": 82.65468,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "399s@140bpm83rpm",
+          "duration_secs": 394,
+          "moving_secs": 394,
+          "start_secs": 1202,
+          "end_secs": 1596,
+          "avg_hr": 145,
+          "max_hr": 152,
+          "min_hr": 138,
+          "avg_cadence": 81.992386,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "205s@149bpm82rpm",
+          "duration_secs": 205,
+          "moving_secs": 205,
+          "start_secs": 1596,
+          "end_secs": 1801,
+          "avg_hr": 149,
+          "max_hr": 154,
+          "min_hr": 144,
+          "avg_cadence": 82.06829,
+          "zone": 3
+        }
+      ],
+      "zone_basis": "hr"
     }
   ],
   "fetch_state": {
@@ -262,6 +341,26 @@
         "last_attempt": "2026-12-11T20:34:22.817641",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i223574687": {
+      "date": "2026-12-16",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-16T16:13:05.437467",
+        "last_attempt": "2026-12-16T16:13:05.437467",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-16T16:10:42.916+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-16T16:13:05.437467",
+        "last_attempt": "2026-12-16T16:13:05.437467",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-16T16:18:05.437467"
       }
     }
   }
