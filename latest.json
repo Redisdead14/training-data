@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-19T02:30:00.447218",
+    "last_updated": "2026-12-19T08:28:59.990213",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.133"
@@ -107,21 +107,21 @@
     "priority": 3,
     "signals": {
       "hrv": {
-        "status": "unavailable",
-        "value": null,
+        "status": "green",
+        "value": 30.0,
         "baseline_7d": 30.0,
-        "delta_pct": null
+        "delta_pct": 0.0
       },
       "rhr": {
-        "status": "amber",
-        "value": 65,
-        "baseline_7d": 61.9,
-        "delta_bpm": 3.1
+        "status": "green",
+        "value": 59,
+        "baseline_7d": 61,
+        "delta_bpm": -2
       },
       "sleep": {
-        "status": "unavailable",
-        "hours": null,
-        "quality": null
+        "status": "green",
+        "hours": 7.4,
+        "quality": 2
       },
       "acwr": {
         "status": "green",
@@ -131,9 +131,9 @@
         "current_day_load_included": false
       },
       "ri": {
-        "status": "unavailable",
-        "value": null,
-        "value_yesterday": 0.88
+        "status": "green",
+        "value": 1.03,
+        "value_yesterday": 0.87
       },
       "tsb": {
         "status": "green",
@@ -141,10 +141,10 @@
       }
     },
     "signal_summary": {
-      "green": 2,
-      "amber": 1,
+      "green": 6,
+      "amber": 0,
       "red": 0,
-      "unavailable": 3
+      "unavailable": 0
     },
     "phase_context": {
       "phase": "Recovery",
@@ -154,7 +154,7 @@
     },
     "race_week_defers": false,
     "modification": null,
-    "reason": "P3 green light. 2 green, 1 amber (threshold 2), 0 red.",
+    "reason": "P3 green light. 6 green, 0 amber (threshold 2), 0 red.",
     "alarm_refs": []
   },
   "health_context": {
@@ -172,7 +172,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-12-15",
-    "age_days": 3,
+    "age_days": 4,
     "total_months": 8,
     "history_confidence": "medium"
   },
@@ -245,12 +245,12 @@
           "unit": "kg"
         }
       },
-      "resting_hr": 65,
-      "hrv": null,
-      "sleep_quality": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_score": null,
+      "resting_hr": 59,
+      "hrv": 30.0,
+      "sleep_quality": 2,
+      "sleep_hours": 7.4,
+      "sleep_formatted": "7h24m",
+      "sleep_score": 82.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
@@ -267,7 +267,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 279,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -279,14 +279,14 @@
     }
   },
   "derived_metrics": {
-    "recovery_index": null,
-    "recovery_index_yesterday": 0.88,
+    "recovery_index": 1.03,
+    "recovery_index_yesterday": 0.87,
     "hrv_baseline_7d": 30.0,
-    "rhr_baseline_7d": 61.9,
+    "rhr_baseline_7d": 61,
     "hrv_baseline_28d": 31.9,
-    "rhr_baseline_28d": 59.1,
-    "latest_hrv": null,
-    "latest_rhr": 65,
+    "rhr_baseline_28d": 58.9,
+    "latest_hrv": 30.0,
+    "latest_rhr": 59,
     "acwr": 1.15,
     "acwr_interpretation": "optimal",
     "acwr_scope": "live_retrospective",
@@ -309,7 +309,7 @@
     "multi_sport_detected": false,
     "strain": 10.0,
     "stress_tolerance": 0.3,
-    "load_recovery_ratio": null,
+    "load_recovery_ratio": 0.3,
     "tss_7d_total": 27.0,
     "tss_28d_total": 94.0,
     "zone_distribution_7d": {
@@ -671,7 +671,7 @@
           "current_week_hard_days_total": 0,
           "race_proximity": null,
           "next_week_load": 2.88,
-          "plan_coverage_current_week": 1.0,
+          "plan_coverage_current_week": 2.0,
           "plan_coverage_next_week": 3.0
         },
         "data_quality": "good",
@@ -707,13 +707,13 @@
     "p_max": 750,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-19T02:30:00.446049",
+    "calculation_timestamp": "2026-12-19T08:28:59.989415",
     "data_quality": {
-      "hrv_data_points": 6,
+      "hrv_data_points": 7,
       "rhr_data_points": 7,
       "activities_7d": 1,
       "activities_28d": 4,
-      "planned_workouts_7d": 4,
+      "planned_workouts_7d": 5,
       "ftp_history_days": {
         "indoor": 28,
         "outdoor": 92
@@ -1357,13 +1357,13 @@
       "display": {
         "weight": null
       },
-      "resting_hr": 65,
-      "hrv_rmssd": null,
+      "resting_hr": 59,
+      "hrv_rmssd": 30.0,
       "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_formatted": null,
-      "sleep_quality": null,
-      "sleep_score": null,
+      "sleep_hours": 7.4,
+      "sleep_formatted": "7h24m",
+      "sleep_quality": 2,
+      "sleep_score": 82.0,
       "mental_energy": null,
       "avg_sleeping_hr": null,
       "vo2max": null,
@@ -1383,7 +1383,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": null,
+      "steps": 279,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -1407,6 +1407,19 @@
       "workout_summary": null,
       "has_terrain": false,
       "description": "Plan perte de poids \u2192 76 kg (3 s\u00e9ances/semaine). Cibles en watts D500 (ERG), FTP int\u00e9rieure 180 W.\nZ2 \u00e0 115-121 W. Profil Edge \u00ab Home trainer \u00bb. Pi\u00e8ce 17-18 \u00b0C, ventilateur puissant. 1 \u00e0 1,5 bidon/h avec sel. 40-60 g de glucides/h, ne pas la faire en d\u00e9ficit. Se lever 30 s toutes les 15 min.\nOption dehors si sec : 2h45, 126-140 W au 4iiii (FTP 194), plafond 150 W en bosse, NP < 140 W.\n\n\u00c9chauffement\n- 10m ramp 90-112w 85-95rpm\n\nZ2\n- 105m 115-121w 85-95rpm\n\nRetour au calme\n- 5m 90w"
+    },
+    {
+      "id": 170774999,
+      "date": "2026-12-19",
+      "name": "E-2h00 \u00b7 Longue Z2 2h00",
+      "type": "WORKOUT",
+      "sport_type": "Ride",
+      "planned_tss": 88,
+      "duration_hours": 2.0,
+      "duration_formatted": "2h",
+      "workout_summary": null,
+      "has_terrain": false,
+      "description": "Plan perte de poids \u2192 76 kg (3 s\u00e9ances/semaine). Semaine de No\u00ebl, plus l\u00e9g\u00e8re. Bilan poids / tour de taille.\nDehors si sec (4iiii, FTP 194) : 126-140 W sur le plat, plafond 150 W en bosse, NP < 140 W, relances assises.\nSinon home trainer 1h30 \u00e0 64-67 % (ERG D500).\n40-60 g de glucides/h : c'est la s\u00e9ance qui br\u00fble le plus, ne pas la faire en d\u00e9ficit.\n\n- 15m 55-65%\n- 95m 65-72%\n- 10m 50-55%"
     },
     {
       "id": 153884877,
@@ -1449,12 +1462,12 @@
     }
   ],
   "workout_summary_stats": {
-    "attempted": 4,
+    "attempted": 5,
     "success": 0,
     "patternA": 0,
     "patternB": 0,
     "bail_no_workout_doc": 0,
-    "bail_no_match": 4
+    "bail_no_match": 5
   },
   "weekly_summary": {
     "total_training_hours": 0.5,
@@ -1462,7 +1475,7 @@
     "total_tss": 27,
     "activities_count": 1,
     "avg_hrv": 30.0,
-    "avg_resting_hr": 61.9
+    "avg_resting_hr": 61.0
   },
   "race_calendar": {
     "next_race": null,
