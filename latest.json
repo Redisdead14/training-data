@@ -71,7 +71,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-20T00:36:59.664494",
+    "last_updated": "2026-12-20T05:41:15.806064",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.133"
@@ -137,7 +137,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": -7.3
+        "value": 7.5
       }
     },
     "signal_summary": {
@@ -172,7 +172,7 @@
   "history": {
     "available": true,
     "last_generated": "2026-12-15",
-    "age_days": 4,
+    "age_days": 5,
     "total_months": 8,
     "history_confidence": "medium"
   },
@@ -198,17 +198,17 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 14.44,
-      "atl": 21.74,
-      "tsb": -7.3,
-      "ramp_rate": 2.41,
+      "ctl": 10.76,
+      "atl": 3.27,
+      "tsb": 7.49,
+      "ramp_rate": -1.27,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 179.5,
-      "w_prime": 17724,
+      "eftp": 179.1,
+      "w_prime": 17689,
       "w_prime_kj": 17.7,
-      "p_max": 750,
+      "p_max": 748,
       "vo2max": null,
       "sports": {
         "cycling": {
@@ -517,9 +517,9 @@
               "source": "observed_outdoor",
               "coggan_watts": 188,
               "coggan_wpkg": 2.28,
-              "cp_model_watts": 224,
-              "cp_model_wpkg": 2.72,
-              "model_divergence_pct": -49.6
+              "cp_model_watts": 223,
+              "cp_model_wpkg": 2.71,
+              "model_divergence_pct": -49.3
             },
             "1200s": {
               "actual_watts": 113,
@@ -584,7 +584,7 @@
           },
           "coverage_ratio": 0.57,
           "ftp_used": 194,
-          "w_prime_used": 17724,
+          "w_prime_used": 17689,
           "ftp_staleness_days": 45,
           "model_trust_note": "CP/W' model (P=CP+W'/t) is primary for durations \u226420min where W' contribution is meaningful. Coggan duration factors (Allen & Coggan, 3rd ed.) are the established reference for \u226560min. 30min is the crossover zone where both apply. model_divergence_pct = (actual - CP_model) / CP_model \u00d7 100. Positive divergence at short durations may indicate strong anaerobic capacity or stale W' value. Indoor MMP is typically 3-5% lower than outdoor (cooling, motivation) \u2014 source flag indicates which environment produced each anchor."
         }
@@ -700,13 +700,13 @@
       "benchmark_percentage": "-0.5%",
       "seasonal_expected": false
     },
-    "eftp": 179.5,
-    "w_prime": 17724,
+    "eftp": 179.1,
+    "w_prime": 17689,
     "w_prime_kj": 17.7,
-    "p_max": 750,
+    "p_max": 748,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-20T00:36:59.663568",
+    "calculation_timestamp": "2026-12-20T05:41:15.805538",
     "data_quality": {
       "hrv_data_points": 6,
       "rhr_data_points": 7,
