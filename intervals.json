@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:12:25.035416",
+  "generated_at": "2026-12-22T16:21:35.861929",
   "schema_version": 1,
   "version": "3.133",
   "script_hash": "eb9aac916af3",
@@ -204,6 +204,125 @@
         }
       ],
       "zone_basis": "hr"
+    },
+    {
+      "activity_id": "i226440326",
+      "date": "2026-12-22",
+      "start_datetime": "2026-12-22T16:39:43",
+      "type": "Run",
+      "name": "Pont-H\u00e9bert - Footing 30'",
+      "interval_summary": [
+        "2x 5m1s 122bpm",
+        "3x 6m13s 142bpm",
+        "1x 80s 145bpm",
+        "1x 34s 109bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "301s@122bpm72rpm",
+          "duration_secs": 301,
+          "moving_secs": 301,
+          "start_secs": 0,
+          "end_secs": 301,
+          "avg_hr": 125,
+          "max_hr": 136,
+          "min_hr": 79,
+          "avg_cadence": 82.70764,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "373s@142bpm83rpm",
+          "duration_secs": 355,
+          "moving_secs": 355,
+          "start_secs": 301,
+          "end_secs": 656,
+          "avg_hr": 140,
+          "max_hr": 147,
+          "min_hr": 133,
+          "avg_cadence": 83.70704,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "373s@142bpm83rpm",
+          "duration_secs": 376,
+          "moving_secs": 376,
+          "start_secs": 656,
+          "end_secs": 1032,
+          "avg_hr": 142,
+          "max_hr": 151,
+          "min_hr": 134,
+          "avg_cadence": 82.32979,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "373s@142bpm83rpm",
+          "duration_secs": 389,
+          "moving_secs": 389,
+          "start_secs": 1032,
+          "end_secs": 1421,
+          "avg_hr": 143,
+          "max_hr": 151,
+          "min_hr": 138,
+          "avg_cadence": 81.7018,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "80s@145bpm82rpm",
+          "duration_secs": 80,
+          "moving_secs": 80,
+          "start_secs": 1421,
+          "end_secs": 1501,
+          "avg_hr": 145,
+          "max_hr": 147,
+          "min_hr": 143,
+          "avg_cadence": 81.925,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "301s@122bpm72rpm",
+          "duration_secs": 300,
+          "moving_secs": 300,
+          "start_secs": 1501,
+          "end_secs": 1801,
+          "avg_hr": 118,
+          "max_hr": 142,
+          "min_hr": 105,
+          "avg_cadence": 60.76,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "34s@109bpm19rpm",
+          "duration_secs": 34,
+          "moving_secs": 34,
+          "start_secs": 1801,
+          "end_secs": 1835,
+          "avg_hr": 109,
+          "max_hr": 113,
+          "min_hr": 104,
+          "avg_cadence": 19.029411,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "moving_secs": 1,
+          "start_secs": 1835,
+          "end_secs": 1836,
+          "avg_hr": 105,
+          "max_hr": 105,
+          "min_hr": 105,
+          "avg_cadence": 61.0,
+          "zone": 1
+        }
+      ],
+      "zone_basis": "hr"
     }
   ],
   "fetch_state": {
@@ -243,6 +362,26 @@
         "last_attempt": "2026-12-19T14:33:02.229450",
         "status": "tombstone",
         "reason": "retry_expired"
+      }
+    },
+    "i226440326": {
+      "date": "2026-12-22",
+      "paired_planned": true,
+      "intervals": {
+        "attempts": 1,
+        "first_seen": "2026-12-22T16:21:35.861929",
+        "last_attempt": "2026-12-22T16:21:35.861929",
+        "status": "ok",
+        "reason": "ok",
+        "source_icu_sync_date": "2026-12-22T16:15:21.031+00:00"
+      },
+      "streams": {
+        "attempts": 1,
+        "first_seen": "2026-12-22T16:21:35.861929",
+        "last_attempt": "2026-12-22T16:21:35.861929",
+        "status": "pending",
+        "reason": "no_data",
+        "next_retry_at": "2026-12-22T16:26:35.861929"
       }
     }
   }
