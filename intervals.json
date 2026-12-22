@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:21:35.861929",
+  "generated_at": "2026-12-22T21:30:33.115353",
   "schema_version": 1,
   "version": "3.133",
   "script_hash": "eb9aac916af3",
@@ -376,12 +376,12 @@
         "source_icu_sync_date": "2026-12-22T16:15:21.031+00:00"
       },
       "streams": {
-        "attempts": 1,
+        "attempts": 2,
         "first_seen": "2026-12-22T16:21:35.861929",
-        "last_attempt": "2026-12-22T16:21:35.861929",
+        "last_attempt": "2026-12-22T21:30:33.115353",
         "status": "pending",
         "reason": "no_data",
-        "next_retry_at": "2026-12-22T16:26:35.861929"
+        "next_retry_at": "2026-12-22T21:35:33.115353"
       }
     }
   }
