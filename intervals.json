@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:46:35.234210",
+  "generated_at": "2026-12-29T22:07:34.915425",
   "schema_version": 1,
   "version": "3.133",
   "script_hash": "eb9aac916af3",
@@ -205,34 +205,6 @@
       "zone_basis": "hr"
     },
     {
-      "activity_id": "i229540369",
-      "date": "2026-12-29",
-      "start_datetime": "2026-12-29T17:53:36",
-      "type": "VirtualRide",
-      "name": "Zwift - Intervals icu: HT Z2 45' (110-118 W)",
-      "interval_summary": null,
-      "intervals": [
-        {
-          "type": "RECOVERY",
-          "duration_secs": 2734,
-          "moving_secs": 2734,
-          "start_secs": 0,
-          "end_secs": 2734,
-          "avg_power": 106,
-          "max_power": 223,
-          "avg_hr": 123,
-          "max_hr": 137,
-          "min_hr": 78,
-          "avg_cadence": 90.26664,
-          "zone": 1,
-          "w_bal_start": 14400,
-          "w_bal_end": 14399,
-          "training_load": 27.818083
-        }
-      ],
-      "zone_basis": "power"
-    },
-    {
       "activity_id": "i229540317",
       "date": "2026-12-29",
       "start_datetime": "2026-12-29T17:53:35",
@@ -369,25 +341,6 @@
         "last_attempt": "2026-12-25T15:13:31.111473",
         "status": "tombstone",
         "reason": "retry_expired"
-      }
-    },
-    "i229540369": {
-      "date": "2026-12-29",
-      "intervals": {
-        "attempts": 1,
-        "first_seen": "2026-12-29T17:46:11.034336",
-        "last_attempt": "2026-12-29T17:46:11.034336",
-        "status": "ok",
-        "reason": "ok",
-        "source_icu_sync_date": "2026-12-29T17:39:22.806+00:00"
-      },
-      "streams": {
-        "attempts": 1,
-        "first_seen": "2026-12-29T17:46:11.034336",
-        "last_attempt": "2026-12-29T17:46:11.034336",
-        "status": "pending",
-        "reason": "no_data",
-        "next_retry_at": "2026-12-29T17:51:11.034336"
       }
     },
     "i229540317": {
